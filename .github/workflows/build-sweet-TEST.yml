@@ -1,7 +1,7 @@
 name: TEST build sweet (sm6150) installer (upstream-4.14.336, NOT a release)
 on:
   push:
-    branches: [upstream-4.14.336]
+    branches: [lawrun_boot]
   workflow_dispatch:
 env:
   VER: '15.0-TEST'
